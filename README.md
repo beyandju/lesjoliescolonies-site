@@ -1,2 +1,2 @@
 # lesjoliescolonies-site
-git init git add . git commit -m "Initial commit" git branch -M main git remote add origin https://github.com/TonCompte/lesjoliescolonies-site.git git push -u origin main
+Tourisme et loisirs; Site web de réservation d'hébergements, de voyages et de colonies de vacances. Votre référence pour avis, photos et classements d'activités de tourisme et de loisirs. Ainsi que votre comparateurs et agences en ligne pour vols, hôtels, locations et site de loisirs.
